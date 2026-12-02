@@ -1,0 +1,6 @@
+{
+  "name": "CycleCare",
+  "description": "Offline-first personal menstrual health management, symptom tracking, and deterministic cycle prediction.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
